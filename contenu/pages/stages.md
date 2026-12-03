@@ -4,23 +4,25 @@ introduction: "Mes expériences en entreprise pendant le BTS SIO : l'organisme d
 ---
 ## Stage de 1re année : InBelli Consulting
 
-[À COMPLÉTER : dates exactes du stage, du … au … (durée en semaines)]
+Stage effectué en juin 2026.
 
 ### L'organisme d'accueil
 
 - **Secteur d'activité** : conseil aux entreprises. InBelli Consulting accompagne
   des PME, des ETI et des entreprises de services.
-- **Taille** : [À COMPLÉTER : nombre de personnes dans l'entreprise] L'entreprise
-  était en phase de lancement pendant mon stage.
+- **Taille** : une très petite structure en phase de lancement, composée de son
+  fondateur, qui était aussi mon maître de stage. Une autre stagiaire travaillait
+  avec nous.
 - **Lieu** : le Big Crescendo, un espace de coworking à Tarbes, avec deux jours de
   télétravail par semaine.
-- **Organisation de l'informatique** : [À COMPLÉTER : l'entreprise a-t-elle un
-  service informatique ou un prestataire ? Qui gère le site et les outils ?]
-- **Environnement technique** : la version payante d'Odoo (site web, nom de domaine
-  et applications de gestion), les outils de visioconférence pour le travail à
-  distance, CapCut et du matériel de tournage (micros-cravates, panneau LED,
-  projecteur COB) pour la vidéo. [À COMPLÉTER : poste de travail, système
-  d'exploitation, autres logiciels utilisés]
+- **Organisation de l'informatique** : l'entreprise n'a ni service informatique
+  ni prestataire. Les outils sont des services en ligne (Odoo), et chacun
+  travaille sur son propre ordinateur.
+- **Environnement technique** : mon ordinateur personnel, la version payante
+  d'Odoo (site web, nom de domaine et applications de gestion), les outils de
+  visioconférence pour le travail à distance, CapCut et DaVinci Resolve pour le
+  montage, et du matériel de tournage (micros-cravates, panneau LED, projecteur
+  COB) pour la vidéo.
 
 ### Missions et tâches réalisées
 
@@ -59,11 +61,13 @@ et écrans de l'amphithéâtre, micros-cravates et éclairage LED.
   mon temps et à communiquer à distance. L'espace de coworking m'a permis de
   rencontrer des professionnels et des étudiants venus de nombreux pays.
 
-[À COMPLÉTER : ce que ce stage m'a apporté pour mon projet professionnel]
+Ce stage m'a surtout appris à mener un vrai projet jusqu'au bout : partir d'un
+besoin réel, apprendre les outils nécessaires, respecter une échéance fixe et
+livrer un résultat utilisé par l'entreprise. J'en retiens aussi le montage
+vidéo, une compétence que je n'avais pas avant.
 
 ## Stage de 2e année
 
-Je souhaite réaliser mon stage de 2e année à l'étranger dans le cadre
-d'Erasmus+.
-
-[À COMPLÉTER : entreprise, pays et dates, une fois le stage trouvé]
+Mon stage de 2e année aura lieu **du 4 janvier au 6 février 2027**. Je
+présenterai ici l'entreprise d'accueil, mes missions et mon bilan à l'issue du
+stage.
