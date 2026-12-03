@@ -9,7 +9,7 @@
       {% if page.accroche %}<p class="hero-accroche">{{ page.accroche }}</p>{% endif %}
       <div class="prose">{{ page.html | safe }}</div>
       <p class="actions">
-        <a class="bouton" href="{{ racine }}realisations/">Voir mes réalisations</a>
+        <a class="bouton" href="{{ racine }}realisations/">Voir mes projets</a>
         {% if cv_pdf %}<a class="bouton bouton-clair" href="{{ racine }}{{ cv_pdf }}" download>Télécharger mon CV (PDF)</a>{% endif %}
       </p>
     </div>
@@ -34,7 +34,7 @@
   <div class="cadre">
     <div class="bloc-entete">
       <h2>Dernières réalisations</h2>
-      <a href="{{ racine }}realisations/">Toutes les réalisations ({{ realisations | length }})</a>
+      <a href="{{ racine }}realisations/">Tous les projets ({{ realisations | length }})</a>
     </div>
     <ul class="liste-rea">
       {% for r in realisations[:3] %}{{ ligne_realisation(r, racine, par_id) }}{% endfor %}

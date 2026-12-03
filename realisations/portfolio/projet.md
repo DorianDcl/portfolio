@@ -3,6 +3,8 @@ titre: "Portfolio professionnel en ligne"
 resume: "Mise en ligne et tenue à jour de ce portfolio, un site statique dont le contenu est séparé du code."
 organisation: "Projet personnel, BTS SIO – Lycée Marie Curie, Tarbes"
 periode: formation
+# Domaine technique (voir contenu/domaines.yml) : gestion-parc, systemes-reseaux, developpement ou web
+domaine: web
 date_debut: 2026-11
 date_fin:
 technologies: [Markdown, Git, GitHub Pages, GitHub Actions]

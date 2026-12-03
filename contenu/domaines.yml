@@ -1,0 +1,16 @@
+# Domaines techniques utilisés pour classer les projets (page « Projets »).
+# Dans chaque realisations/…/projet.md, écris l'« id » du domaine sur la ligne « domaine: ».
+# Tu peux changer les intitulés ; ne change pas les « id » déjà utilisés.
+domaines:
+  - id: gestion-parc
+    intitule: Gestion de parc et support
+    description: Inventaire du matériel et des logiciels, assistance aux utilisateurs, gestion des incidents.
+  - id: systemes-reseaux
+    intitule: Systèmes, réseaux et sauvegardes
+    description: Serveurs, stockage, plans de sauvegarde et continuité de service.
+  - id: developpement
+    intitule: Développement d'applications
+    description: Applications web et logicielles, de la conception aux tests.
+  - id: web
+    intitule: Web et présence en ligne
+    description: Sites web, contenus numériques et visibilité de l'organisation.

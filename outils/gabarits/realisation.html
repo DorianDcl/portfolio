@@ -4,7 +4,7 @@
 {% block description %}{{ r.resume or r.titre }}{% endblock %}
 {% block contenu %}
 <article class="cadre page">
-  <p class="fil"><a href="{{ racine }}realisations/">Réalisations</a></p>
+  <p class="fil"><a href="{{ racine }}realisations/">Projets</a>{% if r.periode != "formation" %} · <a href="{{ racine }}stages/">Stages</a>{% endif %}</p>
   <header class="page-entete">
     <p class="rea-meta">{{ etiquette_periode(r) }} <span>{{ r.dates }}</span>{% if r.e6 %} <span class="e6">Support de l'épreuve E6</span>{% endif %}</p>
     <h1>{{ r.titre }}</h1>
@@ -54,7 +54,7 @@
   </section>
   {% endif %}
 
-  <p class="retour"><a href="{{ racine }}realisations/">Retour à la liste des réalisations</a></p>
+  <p class="retour"><a href="{{ racine }}realisations/">Retour à la liste des projets</a></p>
 </article>
 
 <dialog class="visionneuse" id="visionneuse" aria-label="Image agrandie">
