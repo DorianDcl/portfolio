@@ -6,6 +6,33 @@
     <h1>{{ page.titre }}</h1>
     {% if page.introduction %}<p class="chapeau">{{ page.introduction }}</p>{% endif %}
   </header>
+  {% if site.formulaire_contact %}
+  <form class="formulaire" id="formulaire-contact" action="{{ site.formulaire_contact }}" method="POST">
+    <h2>M'écrire</h2>
+    <label>Nom et prénom
+      <input type="text" name="nom" autocomplete="name" required maxlength="100">
+    </label>
+    <label>Adresse e-mail
+      <input type="email" name="email" autocomplete="email" required maxlength="150">
+    </label>
+    <label>Objet
+      <select name="objet">
+        <option>Proposition de stage ou d'alternance</option>
+        <option>Question sur une réalisation</option>
+        <option>Autre demande</option>
+      </select>
+    </label>
+    <label>Message
+      <textarea name="message" rows="6" required maxlength="5000"></textarea>
+    </label>
+    <input type="hidden" name="_subject" value="Nouveau message depuis le portfolio">
+    <!-- Champ piège anti-spam : invisible pour les humains, rempli par les robots -->
+    <input type="text" name="_gotcha" class="invisible" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button type="submit" class="bouton">Envoyer le message</button>
+    <p class="formulaire-etat" id="formulaire-etat" role="status" aria-live="polite"></p>
+  </form>
+  <h2 class="contact-titre">Me retrouver</h2>
+  {% endif %}
   <dl class="contact">
     {% if site.email %}
     {% set morceaux = site.email.split('@') %}

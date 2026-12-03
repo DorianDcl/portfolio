@@ -48,7 +48,32 @@
     filtrer();
   }
 
-  // 3. Agrandissement des captures d'écran.
+  // 3. Formulaire de contact : envoi sans quitter la page (sinon, envoi classique).
+  var contact = document.getElementById("formulaire-contact");
+  if (contact && window.fetch) {
+    var etat = document.getElementById("formulaire-etat");
+    var bouton = contact.querySelector("button[type=submit]");
+    contact.addEventListener("submit", function (evenement) {
+      evenement.preventDefault();
+      bouton.disabled = true;
+      etat.className = "formulaire-etat";
+      etat.textContent = "Envoi en cours…";
+      fetch(contact.action, { method: "POST", body: new FormData(contact), headers: { Accept: "application/json" } })
+        .then(function (reponse) {
+          if (!reponse.ok) { throw new Error(); }
+          contact.reset();
+          etat.className = "formulaire-etat ok";
+          etat.textContent = "Merci, votre message a bien été envoyé. Je vous répondrai rapidement.";
+        })
+        .catch(function () {
+          etat.className = "formulaire-etat erreur";
+          etat.textContent = "Le message n'a pas pu être envoyé. Réessayez, ou écrivez-moi directement à l'adresse ci-dessous.";
+        })
+        .then(function () { bouton.disabled = false; });
+    });
+  }
+
+  // 4. Agrandissement des captures d'écran.
   var visionneuse = document.getElementById("visionneuse");
   if (visionneuse && typeof visionneuse.showModal === "function") {
     var image = visionneuse.querySelector("img");
