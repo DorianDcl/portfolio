@@ -14,4 +14,6 @@ url_portfolio: "https://doriandcl.github.io/portfolio/"
 email: dorian.dacol@gmail.com
 ville: Tarbes et ses environs (Hautes-Pyrénées)
 github: "https://github.com/DorianDcl"
-linkedin: ""                 # exemple : https://www.linkedin.com/in/ton-profil
+linkedin: ""
+# Adresse du formulaire de contact (service Formspree). Laisse vide pour masquer le formulaire.
+formulaire_contact: "https://formspree.io/f/mrpkzevr"                 # exemple : https://www.linkedin.com/in/ton-profil
