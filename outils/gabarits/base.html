@@ -48,6 +48,11 @@
   <footer class="pied">
     <div class="cadre pied-interieur">
       <p>{{ site.nom }}. {{ site.titre }}, {{ site.centre }}.</p>
+      <p class="pied-liens">
+        {% if site.linkedin %}<a href="{{ site.linkedin }}" rel="noopener me">LinkedIn</a>{% endif %}
+        {% if site.github %}<a href="{{ site.github }}" rel="noopener me">GitHub</a>{% endif %}
+        <a href="{{ racine }}contact/">Me contacter</a>
+      </p>
 {% if objectif %}
       <p><strong>{{ bandeau }}</strong></p>
 {% endif %}

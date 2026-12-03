@@ -255,6 +255,9 @@ p, ul, ol, dl { margin: 0; }
 
 /* ---------- Pied de page ---------- */
 .pied { border-top: 1px solid var(--trait); color: var(--ardoise); font-size: 0.88rem; }
+.pied-liens { display: flex; gap: 1.2rem; }
+.pied a { color: var(--ardoise); }
+.pied a:hover { color: var(--bleu); }
 .pied-interieur { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.3rem 2rem; padding-block: 1.5rem; }
 
 /* ---------- Petits écrans ---------- */
