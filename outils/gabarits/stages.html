@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% from "_macros.html" import ligne_realisation %}
+{% block titre %}Stages – {{ site.nom }}{% endblock %}
+{% block contenu %}
+<div class="cadre page">
+  <header class="page-entete">
+    <h1>{{ page.titre }}</h1>
+    {% if page.introduction %}<p class="chapeau">{{ page.introduction }}</p>{% endif %}
+  </header>
+  <div class="prose">{{ page.html | safe }}</div>
+
+  {% for g in stages %}
+  <section class="stage-realisations" aria-labelledby="rea-{{ g.id }}">
+    <h2 id="rea-{{ g.id }}">Réalisations du {{ g.court | lower }}</h2>
+    <ul class="liste-rea">
+      {% for r in g.realisations %}{{ ligne_realisation(r, racine, par_id) }}{% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

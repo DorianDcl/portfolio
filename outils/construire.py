@@ -197,6 +197,11 @@ def charger_competences() -> list[dict]:
     return donnees.get("competences", [])
 
 
+def charger_domaines() -> list[dict]:
+    donnees = lire_yaml(RACINE / "contenu" / "domaines.yml")
+    return [d for d in donnees.get("domaines", []) if isinstance(d, dict) and d.get("id")]
+
+
 def traiter_images(dossier: Path, cible: Path, legendes: dict) -> list[dict]:
     """Redimensionne et allège chaque image (format WebP) + crée une vignette."""
     images = []
@@ -273,8 +278,9 @@ def charger_liens(entete: dict, fichier: Path) -> list[dict]:
     return liens
 
 
-def charger_realisations(competences: list[dict]) -> list[dict]:
+def charger_realisations(competences: list[dict], domaines: list[dict]) -> list[dict]:
     ids = [c["id"] for c in competences]
+    ids_domaines = [d["id"] for d in domaines]
     realisations = []
     base = SOURCE / "realisations"
     for dossier in sorted(p for p in base.iterdir() if p.is_dir()):
@@ -298,6 +304,12 @@ def charger_realisations(competences: list[dict]) -> list[dict]:
         if periode not in PERIODES:
             verifier_liste_fixe([periode or "(vide)"], list(PERIODES), fichier, "periode")
             periode = "formation"
+        domaine = str(entete.get("domaine") or "").strip()
+        if not domaine:
+            erreur(fichier, "il manque la ligne « domaine: » dans l'en-tête. "
+                            f"Valeurs possibles : {', '.join(ids_domaines)}.")
+        elif not verifier_liste_fixe([domaine], ids_domaines, fichier, "domaine"):
+            domaine = ""
         comps = verifier_liste_fixe(en_liste(entete.get("competences")), ids, fichier, "competences")
         if not en_liste(entete.get("competences")):
             avertir(f"realisations/{dossier.name} : aucune compétence indiquée, "
@@ -316,6 +328,7 @@ def charger_realisations(competences: list[dict]) -> list[dict]:
             "resume": str(entete.get("resume") or ""),
             "organisation": str(entete.get("organisation") or ""),
             "periode": periode,
+            "domaine": domaine,
             "periode_nom": PERIODES[periode],
             "periode_court": PERIODES_COURT[periode],
             "debut": debut, "fin": fin,
@@ -478,9 +491,10 @@ def construire() -> int:
     site = lire_yaml(SOURCE / "contenu" / "site.yml")
     cv = lire_yaml(SOURCE / "contenu" / "cv.yml")
     competences = charger_competences()
-    realisations = charger_realisations(competences)
+    domaines = charger_domaines()
+    realisations = charger_realisations(competences, domaines)
     veilles = charger_veilles()
-    pages = {nom: charger_page(nom) for nom in ("accueil", "bts-sio", "parcours", "contact")}
+    pages = {nom: charger_page(nom) for nom in ("accueil", "bts-sio", "stages", "contact")}
 
     par_id = {c["id"]: c for c in competences}
     for c in competences:
@@ -491,6 +505,11 @@ def construire() -> int:
                 "realisations": sorted((r for r in realisations if r["periode"] == pid),
                                        key=lambda r: r["tri"])}
                for pid, nom in PERIODES.items()]
+    # Page « Projets » : un groupe par domaine technique (seuls les domaines utilisés s'affichent)
+    par_domaine = [dict(d, realisations=[r for r in realisations if r["domaine"] == d["id"]])
+                   for d in domaines]
+    par_domaine = [d for d in par_domaine if d["realisations"]]
+    stages = [g for g in groupes if g["id"].startswith("stage") and g["realisations"]]
     technologies = sorted({t for r in realisations for t in r["technologies"]}, key=str.lower)
 
     env = Environment(loader=FileSystemLoader(OUTILS / "gabarits"), autoescape=True,
@@ -499,6 +518,7 @@ def construire() -> int:
     contexte = {
         "site": site, "cv": cv, "competences": competences, "par_id": par_id,
         "realisations": realisations, "veilles": veilles, "groupes": groupes,
+        "domaines": domaines, "par_domaine": par_domaine, "stages": stages,
         "technologies": technologies, "periodes_court": PERIODES_COURT,
         "annee": dt.date.today().year,
         "mise_a_jour": date_fr((dt.date.today(), "jour")),
@@ -533,7 +553,7 @@ def construire() -> int:
     ecrire(env, "accueil.html", "index.html", page=pages["accueil"], actif="accueil", **contexte)
     ecrire(env, "page.html", "bts-sio/index.html", page=pages["bts-sio"], actif="bts-sio", **contexte)
     ecrire(env, "cv.html", "cv/index.html", actif="cv", **contexte)
-    ecrire(env, "parcours.html", "parcours/index.html", page=pages["parcours"], actif="parcours", **contexte)
+    ecrire(env, "stages.html", "stages/index.html", page=pages["stages"], actif="stages", **contexte)
     ecrire(env, "realisations.html", "realisations/index.html", actif="realisations", **contexte)
     for r in realisations:
         ecrire(env, "realisation.html", r["url"] + "index.html", r=r, actif="realisations", **contexte)

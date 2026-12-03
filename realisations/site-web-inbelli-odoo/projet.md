@@ -3,6 +3,8 @@ titre: "Participation à la création du site web d'InBelli Consulting sur Odoo"
 resume: "Pendant mon stage de 1re année, j'ai participé à la mise en place du site web d'une entreprise en phase de lancement, sur le CMS Odoo."
 organisation: "InBelli Consulting, Tarbes (stage de 1re année)"
 periode: stage-1
+# Domaine technique (voir contenu/domaines.yml) : gestion-parc, systemes-reseaux, developpement ou web
+domaine: web
 # Mes captures datent du 16 au 19 juin 2026. Remplace par les dates exactes du stage (année-mois-jour).
 date_debut: 2026-06
 date_fin: 2026-06

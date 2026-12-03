@@ -36,7 +36,7 @@ en donne la vue d'ensemble.
 
 La formation comprend deux périodes de stage en entreprise, une par année.
 Elles permettent de mettre en pratique les enseignements dans un contexte
-professionnel réel ; je les présente dans mon [parcours](../parcours/).
+professionnel réel ; je les présente dans mon [page Stages](../stages/).
 
 ## Les débouchés
 

@@ -1,12 +1,20 @@
 {% extends "base.html" %}
 {% from "_macros.html" import ligne_realisation %}
-{% block titre %}Réalisations – {{ site.nom }}{% endblock %}
+{% block titre %}Projets – {{ site.nom }}{% endblock %}
 {% block contenu %}
 <div class="cadre page">
   <header class="page-entete">
-    <h1>Réalisations professionnelles</h1>
-    <p class="chapeau">Les projets menés en cours de formation et en stage. Chaque page décrit le contexte, la démarche, le résultat et les compétences mobilisées.</p>
+    <h1>Projets et réalisations</h1>
+    <p class="chapeau">Les travaux pratiques et projets menés en formation et en stage, classés par domaine technique. Chaque fiche décrit le contexte, la démarche, le résultat et les compétences mobilisées.</p>
   </header>
+
+  {% if par_domaine | length > 1 %}
+  <nav class="sommaire-domaines" aria-label="Domaines techniques">
+    <ul>
+      {% for d in par_domaine %}<li><a href="#{{ d.id }}">{{ d.intitule }} <span class="discret">({{ d.realisations | length }})</span></a></li>{% endfor %}
+    </ul>
+  </nav>
+  {% endif %}
 
   <form class="filtres" id="filtres" hidden>
     <label>Compétence
@@ -31,9 +39,17 @@
   </form>
   <p class="compteur" id="compteur" aria-live="polite">{{ realisations | length }} réalisation{{ 's' if realisations | length > 1 }}</p>
 
-  <ul class="liste-rea" id="liste-rea">
-    {% for r in realisations %}{{ ligne_realisation(r, racine, par_id) }}{% endfor %}
-  </ul>
+  <div id="liste-rea">
+    {% for d in par_domaine %}
+    <section class="domaine" id="{{ d.id }}" aria-labelledby="titre-{{ d.id }}">
+      <h2 id="titre-{{ d.id }}">{{ d.intitule }}</h2>
+      {% if d.description %}<p class="discret domaine-description">{{ d.description }}</p>{% endif %}
+      <ul class="liste-rea">
+        {% for r in d.realisations %}{{ ligne_realisation(r, racine, par_id) }}{% endfor %}
+      </ul>
+    </section>
+    {% endfor %}
+  </div>
   <p id="aucune" class="vide" hidden>Aucune réalisation ne correspond à ces filtres. Choisis « Tout afficher » pour revenir à la liste complète.</p>
 </div>
 {% endblock %}

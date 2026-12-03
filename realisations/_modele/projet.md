@@ -10,6 +10,10 @@ organisation: "Nom de l'entreprise ou du contexte (réel ou fictif)"
 # Période : formation, stage-1 ou stage-2
 periode: formation
 
+# Domaine technique, pour le classement de la page « Projets » (voir contenu/domaines.yml) :
+#   gestion-parc, systemes-reseaux, developpement ou web
+domaine: developpement
+
 # Dates au format année-mois-jour (ou année-mois). Laisse date_fin vide si c'est en cours.
 date_debut: 2026-01-01
 date_fin:

@@ -62,7 +62,8 @@ ligne tout seul en une à deux minutes.
 | Mon nom, mon courriel, mes liens GitHub et LinkedIn, l'adresse du site | `contenu/site.yml` |
 | Le texte de la page d'accueil | `contenu/pages/accueil.md` |
 | La présentation du BTS SIO | `contenu/pages/bts-sio.md` |
-| Le texte de la page Parcours | `contenu/pages/parcours.md` |
+| Le texte de la page Stages (organisme, missions, problématique, bilan) | `contenu/pages/stages.md` |
+| Les domaines techniques qui classent la page Projets | `contenu/domaines.yml` |
 | Le texte de la page Contact | `contenu/pages/contact.md` |
 | Mon CV (et les dates du parcours) | `contenu/cv.yml` |
 | Une réalisation | `realisations/nom-du-dossier/projet.md` |
@@ -127,6 +128,7 @@ titre: "Application de gestion de tickets"
 resume: "Application web permettant aux salariés de signaler un incident et au technicien de le suivre."
 organisation: "Adour Expertise (contexte fictif)"
 periode: formation
+domaine: developpement     # gestion-parc, systemes-reseaux, developpement ou web
 date_debut: 2026-12-01
 date_fin: 2027-01-20
 technologies: [PHP, MySQL, HTML, CSS, Git]

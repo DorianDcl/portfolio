@@ -13,7 +13,8 @@
   var formulaire = document.getElementById("filtres");
   var liste = document.getElementById("liste-rea");
   if (formulaire && liste) {
-    var lignes = Array.prototype.slice.call(liste.children);
+    var lignes = Array.prototype.slice.call(liste.querySelectorAll("li.rea"));
+    var sections = Array.prototype.slice.call(liste.querySelectorAll("section.domaine"));
     var compteur = document.getElementById("compteur");
     var aucune = document.getElementById("aucune");
     var filtrer = function () {
@@ -31,6 +32,10 @@
       compteur.textContent = visibles + " réalisation" + (visibles > 1 ? "s" : "") +
         (visibles < lignes.length ? " sur " + lignes.length : "");
       aucune.hidden = visibles !== 0;
+      // Masque les domaines dont aucun projet ne correspond aux filtres
+      sections.forEach(function (section) {
+        section.hidden = !section.querySelector("li.rea:not([hidden])");
+      });
     };
     formulaire.hidden = false;
     formulaire.addEventListener("change", filtrer);

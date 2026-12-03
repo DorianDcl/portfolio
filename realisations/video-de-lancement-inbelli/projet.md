@@ -3,6 +3,8 @@ titre: "Vidéo de lancement « Hook Total » d'InBelli Consulting"
 resume: "Pendant mon stage de 1re année, j'ai préparé, tourné et monté la première vidéo officielle de l'entreprise."
 organisation: "InBelli Consulting, Tarbes (stage de 1re année)"
 periode: stage-1
+# Domaine technique (voir contenu/domaines.yml) : gestion-parc, systemes-reseaux, developpement ou web
+domaine: web
 # Remplace par les dates exactes du stage (année-mois-jour).
 date_debut: 2026-06
 date_fin: 2026-06

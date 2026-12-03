@@ -31,7 +31,7 @@
         <ul class="menu">
           {% for cle, libelle, lien in [
             ('accueil', 'Accueil', ''), ('bts-sio', 'BTS SIO', 'bts-sio/'), ('cv', 'CV', 'cv/'),
-            ('parcours', 'Parcours', 'parcours/'), ('realisations', 'Réalisations', 'realisations/'),
+            ('realisations', 'Projets', 'realisations/'), ('stages', 'Stages', 'stages/'),
             ('competences', 'Compétences', 'competences/'), ('veille', 'Veille', 'veille/'),
             ('contact', 'Contact', 'contact/')] %}
           <li><a href="{{ racine }}{{ lien }}"{% if actif == cle %} aria-current="page"{% endif %}>{{ libelle }}</a></li>

@@ -2,7 +2,7 @@
 
 ## Ce qui est prêt
 
-- [x] Site complet : accueil, BTS SIO, CV, parcours, réalisations, compétences, veille, contact
+- [x] Site complet : accueil, BTS SIO, CV, projets (par domaine), stages, compétences, veille, contact
 - [x] Ajout d'une réalisation sans toucher au code (testé : ajout puis retrait d'une réalisation de test)
 - [x] Liste fixe des compétences avec message d'erreur clair
 - [x] Images redimensionnées automatiquement
@@ -23,7 +23,7 @@
 
 - [ ] Fiche « site Odoo » : dates du stage, ce que j'ai fait moi-même, référencement (oui ou non), difficulté, résultat, bilan
 - [ ] Fiche « vidéo » : dates du stage, résultat, captures des timelines CapCut
-- [ ] Page Parcours : dates du stage 1, stage 2
+- [ ] Page Stages : dates et taille de l'entreprise du stage 1, organisation informatique, stage 2
 - [ ] Fiche « portfolio » : la compléter après la mise en ligne, puis passer `brouillon: false`
 - [ ] Veille : mes vraies sources datées
 

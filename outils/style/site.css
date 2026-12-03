@@ -29,7 +29,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { font-size: 106.25%; -webkit-text-size-adjust: 100%; scroll-padding-top: 1rem; }
+html { font-size: 106.25%; -webkit-text-size-adjust: 100%; scroll-padding-top: 6rem; }
 body {
   margin: 0; background: var(--fond); color: var(--encre);
   font-family: var(--police); font-size: 1rem; line-height: 1.6;
@@ -52,7 +52,7 @@ p, ul, ol, dl { margin: 0; }
 .evitement:focus { top: 1rem; color: #fff; }
 
 /* ---------- En-tête et menu ---------- */
-.entete { border-bottom: 1px solid var(--trait); }
+.entete { border-bottom: 1px solid var(--trait); position: sticky; top: 0; z-index: 5; background: var(--fond); }
 .entete-interieur { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 2rem; padding-block: 0.9rem; }
 .marque { display: flex; flex-direction: column; text-decoration: none; color: var(--encre); line-height: 1.2; }
 .marque-nom { font-weight: 750; font-size: 1.1rem; letter-spacing: -0.01em; }
@@ -192,6 +192,17 @@ p, ul, ol, dl { margin: 0; }
 .competence li + li { margin-top: 0.25rem; }
 .sous-competences { color: var(--ardoise); font-size: 0.95rem; }
 
+/* ---------- Projets par domaine et stages ---------- */
+.sommaire-domaines ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
+.sommaire-domaines a { display: block; padding: 0.35rem 0.8rem; border: 1px solid var(--trait); border-radius: 999px; text-decoration: none; color: var(--encre); font-size: 0.95rem; }
+.sommaire-domaines a:hover { background: var(--brume); }
+.domaine { margin-top: 2.5rem; }
+.domaine[hidden] { display: none; }
+.domaine > h2 { margin-bottom: 0.3rem; }
+.domaine-description { margin-bottom: 1rem; }
+.stage-realisations { margin-top: 3rem; }
+.stage-realisations > h2 { margin-bottom: 1rem; }
+
 /* ---------- Parcours et CV ---------- */
 .deux-colonnes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 4rem; margin-bottom: 3rem; }
 .deux-colonnes section { margin-top: 0; }
@@ -246,7 +257,13 @@ p, ul, ol, dl { margin: 0; }
   .rea-vignette { max-width: 20rem; }
   .cv-item, .cv-competences > div, .contact > div { grid-template-columns: minmax(0, 1fr); gap: 0.1rem; }
   .menu a { padding: 0.3rem 0.5rem; }
-  .entete-interieur { padding-block: 0.7rem; }
+  .entete-interieur { padding-block: 0.6rem; }
+  /* Sur téléphone, le menu fixe défile horizontalement pour rester sur une seule ligne */
+  .entete nav { width: 100%; overflow-x: auto; scrollbar-width: none; }
+  .menu { flex-wrap: nowrap; white-space: nowrap; }
+}
+@media print {
+  .entete { position: static; }
 }
 
 @media print {
