@@ -5,7 +5,7 @@ organisation: "Projet de BTS SIO SLAM – Lycée Marie Curie, Tarbes (client fic
 periode: formation
 domaine: developpement
 date_debut: 2026-11
-date_fin:
+date_fin: 2026-12-15
 technologies: [PHP 8, MySQL / MariaDB, PDO, HTML5, CSS3, WampServer, VS Code, Git, GitHub]
 competences:
   - mode-projet
@@ -32,7 +32,7 @@ brouillon: false
 
 La Maison des Ligues de Lorraine (M2L), client fictif du BTS SIO, veut un site
 pour partager les photos de ses événements sportifs. Ce projet a été réalisé en
-binôme avec Lucas Millerot, puis présenté à l'oral avec l'explication du code.
+binôme avec Lucas M., puis présenté à l'oral le 15 décembre 2026, avec l'explication du code.
 
 Le cahier des charges demandait :
 
@@ -46,9 +46,10 @@ Le cahier des charges demandait :
 
 | | Fichiers |
 |---|---|
-| **Ma partie** | gestion des photos : affichage par page (`index.php`), envoi sécurisé (`ajouter_photo.php`), suppression et archivage (`supprimer_photo.php`) ; gestion des pages de l'album (`admin_pages.php`) ; connexion et déconnexion (`login.php`, `logout.php`) |
-| **Partie de Lucas** | commentaires, inscription, fonctions de sécurité et de contrôle des droits (`auth.php`) |
-| **En commun** | base de données (MCD, MLD, script SQL), configuration, connexion PDO et purge automatique, en-tête et pied de page |
+| **Ma partie** | gestion des photos : envoi sécurisé (`ajouter_photo.php`), suppression et archivage (`supprimer_photo.php`) ; gestion des pages de l'album (`admin_pages.php`) ; connexion et déconnexion (`login.php`, `logout.php`) |
+| **Partie de Lucas** | commentaires (`ajouter_commentaire.php`, `supprimer_commentaire.php`), inscription (`register.php`), fonctions de sécurité et de contrôle des droits (`auth.php`) |
+| **Partagé** | `index.php` : j'ai codé l'affichage des photos, Lucas celui des commentaires |
+| **En commun** | base de données (MCD, MLD, script SQL), configuration (`config.php`), connexion PDO et purge automatique (`db.php`), en-tête et pied de page, feuille de style |
 
 ## Conception de la base de données
 
@@ -79,6 +80,14 @@ lancée au chargement des pages, qui efface aussi les fichiers images du disque.
 | Action non autorisée | droits vérifiés côté serveur (auteur ou administrateur), réponse 403 sinon |
 | Double envoi d'un formulaire | motif POST/Redirect/GET |
 
+## Difficultés rencontrées et solutions
+
+| Difficulté | Cause | Solution |
+|---|---|---|
+| Les photos de plus de 2 Mo étaient refusées, alors que le site autorise 5 Mo. | La limite par défaut de PHP sous WAMP (`upload_max_filesize` et `post_max_size` dans `php.ini`) est plus basse que celle de l'application. | Augmenter ces deux valeurs dans `php.ini`. |
+| La suppression automatique au bout de 15 jours semblait ne pas fonctionner. | Je testais avec le compte administrateur, dont la suppression est immédiate par conception. De plus, le planificateur d'événements MySQL (`event_scheduler`) est désactivé par défaut sous WAMP. | Tester avec un compte non administrateur et un délai réduit à 2 minutes, et ajouter une purge en PHP à chaque chargement de page : elle fonctionne même sans le planificateur et supprime aussi les fichiers images. |
+| Erreur fatale « table introuvable » au premier lancement. | Le script SQL n'avait pas été importé. | Importer `creation_tables.sql` dans phpMyAdmin avant de lancer le site. |
+
 ## Pistes d'amélioration
 
 - **Pagination** des photos avec un nombre fixe par page (`LIMIT` / `OFFSET`), pour les événements qui comptent beaucoup de photos.
@@ -91,3 +100,11 @@ lancée au chargement des pages, qui efface aussi les fichiers images du disque.
 - **Sécuriser une application web** : authentification, gestion des droits, protections contre les attaques courantes.
 - **Travailler en équipe** : répartition des fichiers, parties communes et partage du code sur GitHub.
 - **Présenter et justifier son code** à l'oral.
+
+## Bilan personnel
+
+Ce projet m'a appris à concevoir une base de données relationnelle avec des
+clés étrangères adaptées au besoin (CASCADE ou RESTRICT), et à sécuriser une
+application PHP contre les attaques courantes : injection SQL, XSS, CSRF et
+envoi de fichiers malveillants. Il m'a surtout appris à expliquer chaque ligne
+de mon code à l'oral, en suivant le parcours d'une variable.
