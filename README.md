@@ -7,7 +7,7 @@ Site statique du portfolio (épreuve E5), publié avec GitHub Pages.
 - Méthode de veille : [docs/VEILLE-METHODE.md](docs/VEILLE-METHODE.md)
 - Plan de réalisations et planning : [docs/PLAN-REALISATIONS.md](docs/PLAN-REALISATIONS.md)
 - Questions à poser aux professeurs : [docs/QUESTIONS-AUX-PROFS.md](docs/QUESTIONS-AUX-PROFS.md)
-- Message type pour rédiger une réalisation avec Claude : [docs/MODELE-MESSAGE-CLAUDE.md](docs/MODELE-MESSAGE-CLAUDE.md)
+- Message type pour rédiger une réalisation : [docs/MODELE-MESSAGE-REALISATION.md](docs/MODELE-MESSAGE-REALISATION.md)
 
 ## Où se trouve quoi
 

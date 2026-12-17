@@ -1,4 +1,4 @@
-# Message type : rédiger une nouvelle réalisation avec Claude
+# Message type : rédiger une nouvelle réalisation
 
 Copie ce message, remplace ce qui est entre crochets, joins tes captures si tu en as, puis envoie-le.
 
