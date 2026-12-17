@@ -1,6 +1,6 @@
 ---
 titre: "Vidéo de lancement « Hook Total » d'InBelli Consulting"
-resume: "Pendant mon stage de 1re année, j'ai préparé, tourné et monté la première vidéo officielle de l'entreprise."
+resume: "Pendant mon stage de 1re année, j'ai préparé, tourné et monté la première vidéo officielle de l'entreprise, publiée sur sa chaîne YouTube."
 organisation: "InBelli Consulting, Tarbes (stage de 1re année)"
 periode: stage-1
 # Domaine technique (voir contenu/domaines.yml) : gestion-parc, systemes-reseaux, developpement ou web
@@ -14,6 +14,9 @@ competences:
   - developpement-pro
 legendes:
   01-logo-inbelli.png: "Logo de l'entreprise, mis en avant dans l'introduction et la séquence de fin de la vidéo"
+liens:
+  - texte: Voir la vidéo sur YouTube
+    url: https://www.youtube.com/watch?v=UdUhg6SMhzw
 e6: false
 brouillon: false
 ---
@@ -48,8 +51,6 @@ professionnelle.
 6. **Tournage** dans un amphithéâtre équipé de deux écrans et d'un vidéoprojecteur.
 7. **Montage final** : zooms, effets sonores, intégration de l'adresse de courriel professionnelle de l'entreprise, introduction et séquence de fin mettant en avant le logo.
 
-[À COMPLÉTER : ajouter dans le dossier images/ mes captures des timelines CapCut, que j'ai conservées]
-
 ## Organisation du travail
 
 Deux jours par semaine se déroulaient en télétravail. Chaque matin, une
@@ -68,7 +69,13 @@ besoin.
 
 ## Résultat
 
-[À COMPLÉTER : la vidéo a-t-elle été publiée, à quelle date et où ? La deuxième vidéo prévue a-t-elle été réalisée ? Mes notes de stage s'arrêtent avant la mise en ligne.]
+La vidéo a été publiée en juin 2026 sur la chaîne YouTube « TRAJECTOIRES » du
+fondateur, sous le titre [« Ne plus subir, anticiper : Le secret de la
+robustesse organisationnelle »](https://www.youtube.com/watch?v=UdUhg6SMhzw)
+(2 min 13).
+
+C'était la toute première vidéo que je réalisais. J'en ai monté d'autres par
+la suite, nettement plus abouties, qui seront bientôt mises en ligne.
 
 ## Compétences mobilisées
 
@@ -81,5 +88,3 @@ besoin.
 Le télétravail m'a appris à travailler de manière autonome, à gérer mon temps
 et à communiquer efficacement à distance. Ce projet m'a permis de mettre en
 pratique l'ensemble de ce que j'avais appris en montage pendant le stage.
-
-[À COMPLÉTER : ce que je ferais autrement]
