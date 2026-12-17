@@ -5,9 +5,8 @@ organisation: "InBelli Consulting, Tarbes (stage de 1re année)"
 periode: stage-1
 # Domaine technique (voir contenu/domaines.yml) : gestion-parc, systemes-reseaux, developpement ou web
 domaine: web
-# Mes captures datent du 16 au 19 juin 2026. Remplace par les dates exactes du stage (année-mois-jour).
-date_debut: 2026-06
-date_fin: 2026-06
+date_debut: 2026-05-18
+date_fin: 2026-06-19
 technologies: [Odoo, CMS, Visioconférence]
 # Une seule compétence cochée : celle que mes notes de stage prouvent.
 # N'en ajoute une autre que si tu peux l'expliquer et la prouver à l'oral.
@@ -31,7 +30,7 @@ e6: false
 brouillon: false
 ---
 
-Stage effectué en juin 2026.
+Stage effectué du 18 mai au 19 juin 2026 (5 semaines).
 
 ## Contexte
 

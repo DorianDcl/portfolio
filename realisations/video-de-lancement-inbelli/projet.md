@@ -5,9 +5,8 @@ organisation: "InBelli Consulting, Tarbes (stage de 1re année)"
 periode: stage-1
 # Domaine technique (voir contenu/domaines.yml) : gestion-parc, systemes-reseaux, developpement ou web
 domaine: web
-# Remplace par les dates exactes du stage (année-mois-jour).
-date_debut: 2026-06
-date_fin: 2026-06
+date_debut: 2026-05-18
+date_fin: 2026-06-19
 technologies: [CapCut, DaVinci Resolve, Montage vidéo, Visioconférence]
 competences:
   - presence-en-ligne
@@ -19,7 +18,7 @@ e6: false
 brouillon: false
 ---
 
-[À COMPLÉTER : dates exactes du stage, du … au …]
+Stage effectué du 18 mai au 19 juin 2026 (5 semaines).
 
 ## Contexte
 

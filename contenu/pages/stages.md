@@ -4,7 +4,7 @@ introduction: "Mes expériences en entreprise pendant le BTS SIO : l'organisme d
 ---
 ## Stage de 1re année : InBelli Consulting
 
-Stage effectué en juin 2026.
+Stage effectué du 18 mai au 19 juin 2026 (5 semaines).
 
 ### L'organisme d'accueil
 
