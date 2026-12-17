@@ -46,7 +46,7 @@ professionnelle.
 1. **Formation à la prise de vue** : gestion de la lumière, mise en scène, cadrage et ambiance visuelle.
 2. **Matériel** : nous avons sélectionné et commandé des micros-cravates, un panneau LED et un projecteur COB. J'ai appris à régler l'éclairage et à optimiser la prise de son.
 3. **Apprentissage du montage** sur CapCut et DaVinci Resolve à partir de tutoriels, principalement en anglais : coupes, transitions, rythme, zooms dynamiques, effets sonores, éléments graphiques.
-4. **Maquettes d'entraînement** à partir d'extraits de jeux vidéo et de vidéos personnelles, soumises à mon maître de stage, puis améliorées d'après ses retours.
+4. **Maquettes de montage** : à la demande de mon maître de stage, j'ai d'abord monté des vidéos sur des sujets de mon choix (extraits de jeux vidéo, vidéos personnelles). Elles lui ont permis de se faire une idée du rendu possible avant de lancer la vraie vidéo, et m'ont permis de progresser grâce à ses retours.
 5. **Vidéo de fond** : j'ai conçu la vidéo projetée derrière le monologue de mon maître de stage.
 6. **Tournage** dans un amphithéâtre équipé de deux écrans et d'un vidéoprojecteur.
 7. **Montage final** : zooms, effets sonores, intégration de l'adresse de courriel professionnelle de l'entreprise, introduction et séquence de fin mettant en avant le logo.
